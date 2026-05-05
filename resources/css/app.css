@@ -1,0 +1,88 @@
+@import 'bootstrap';
+
+:root {
+    --my-colore-primario: #567b81a6;
+    --my-colore-secondario: rgb(31, 137, 207);
+    --my-colore-testo-sfondo-bianco: #222222;
+    --my-colore-testo-sfondo-primario: #ffffff;
+    --my-font-titolo: "Playfair Display", serif;
+    --my-font-corpo: "Roboto", sans-serif;
+}
+
+body {
+    background: linear-gradient(-45deg, #234791, #6b4c9a, #d59b8c, #3f5efb);
+    background-size: 400% 400%;
+    animation: gradient-move 15s ease infinite;
+    height: 100vh;
+}
+
+@keyframes gradient-move {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.and-bg-navbar {
+    background-color: var(--my-colore-primario);
+}
+
+.sx {
+    width: 75%;
+}
+
+p {
+    font-family: var(--my-font-corpo);
+}
+
+.ricerca {
+    margin-left: 10%;
+}
+
+.secondanav {
+    color: var(--my-colore-secondario);
+}
+
+.navhome {
+    margin-left: 9%;
+}
+
+.navcarrello {
+    margin-top: 15px;
+}
+
+.ingrandimento {
+    font-size: 28px;
+}
+
+.spostacarrello {
+    margin-right: 11%;
+}
+
+.terzanav {
+    margin-left: 11%;
+}
+
+.sposta {
+    margin-left: 3%;
+    margin-right: 3%;
+}
+
+.spostah4 {
+    margin-right: 17%;
+}
+.hover-zoom {
+    transition: transform .2s;
+}
+
+.hover-zoom:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .12), 0 4px 8px rgba(0, 0, 0, .06);
+}
